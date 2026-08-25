@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.rikkeipay.calculator.LlmCostCalculatorTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-08-25T03:31:45" hostname="DESKTOP-EA8PC6A" time="0.23">
+  <properties/>
+  <testcase name="Test IEEE 754 Floating-Point Precision Flaw vs BigDecimal Accuracy" classname="com.rikkeipay.calculator.LlmCostCalculatorTest" time="0.068"/>
+  <testcase name="Test Case 1: input = 15,000 tokens, output = 1,200 tokens" classname="com.rikkeipay.calculator.LlmCostCalculatorTest" time="0.008"/>
+  <testcase name="Test Case 2: input = 250,000 tokens, output = 45,000 tokens" classname="com.rikkeipay.calculator.LlmCostCalculatorTest" time="0.002"/>
+  <testcase name="Test Invalid Input Handling" classname="com.rikkeipay.calculator.LlmCostCalculatorTest" time="0.003"/>
+  <testcase name="Test TraceMetadata serialization to Map and JSON" classname="com.rikkeipay.calculator.LlmCostCalculatorTest" time="0.145"/>
+  <system-out><![CDATA[=== IEEE 754 vs BIGDECIMAL COMPARISON ===
+Double 0.1 + 0.2     = 0.30000000000000004 (L?i sai s? nh? phân!)
+BigDecimal 0.1 + 0.2 = 0.3 (Chính xác tuy?t ??i)
+=== TEST CASE 1 ===
+Input Tokens : 15000
+Output Tokens: 1200
+Calculated   : 0.00148500
+Formatted    : $0.00148500
+=== TEST CASE 2 ===
+Input Tokens : 250000
+Output Tokens: 45000
+Calculated   : 0.03225000
+Formatted    : $0.03225000
+=== TRACE METADATA JSON ===
+{"department":"FINANCE_DEPT","environment":"prod","userId":"USER_9988","sessionId":"SESS_102030","model":"gemini-2.5-flash","estimatedCost":"0.00148500","estimatedCostFormatted":"$0.00148500"}
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,15 @@
++=== IEEE 754 vs BIGDECIMAL COMPARISON ===
+DDouble 0.1 + 0.2     = 0.30000000000000004 (L?i sai s? nh? phân!)
+4BigDecimal 0.1 + 0.2 = 0.3 (Chính xác tuy?t ??i)
+=== TEST CASE 1 ===
+Input Tokens : 15000
+Output Tokens: 1200
+Calculated   : 0.00148500
+Formatted    : $0.00148500
+=== TEST CASE 2 ===
+Input Tokens : 250000
+Output Tokens: 45000
+Calculated   : 0.03225000
+Formatted    : $0.03225000
+=== TRACE METADATA JSON ===
+�{"department":"FINANCE_DEPT","environment":"prod","userId":"USER_9988","sessionId":"SESS_102030","model":"gemini-2.5-flash","estimatedCost":"0.00148500","estimatedCostFormatted":"$0.00148500"}
